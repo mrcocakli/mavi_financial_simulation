@@ -1,5 +1,5 @@
 # Mavi Giyim (BIST: MAVI) — Treasury Report
-*Generated 2026-11-10 20:35 | Data through 2026-07-31*
+*Generated 2026-12-04 06:43 | Data through 2026-07-31*
 
 ## Headline — Latest Quarter
 
